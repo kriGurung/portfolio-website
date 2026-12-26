@@ -1,715 +1,211 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krishna Gurung | Associate Network Engineer</title>
+  <meta name="description" content="Krishna Gurung is an Associate Network Engineer in Kathmandu, Nepal, with hands-on experience in FortiGate, FortiSwitch, Cisco switching, wireless access points, Sophos, MDaemon and Barracuda Email Gateway Defense.">
+  <meta name="author" content="Krishna Gurung">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.krishnagurung3.com.np/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Krishna Gurung | Associate Network Engineer">
+  <meta property="og:description" content="Network security, firewall, switching, wireless and email-security experience in Nepal.">
+  <meta property="og:url" content="https://www.krishnagurung3.com.np/">
+  <meta property="og:image" content="https://www.krishnagurung3.com.np/assets/images/about/profile-picture.jpg">
+  <link rel="icon" href="assets/images/about/profile-picture.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root{--bg:#0b0f0c;--panel:#111713;--panel2:#151d17;--text:#d7e4d7;--muted:#91a391;--line:#2a3a2d;--accent:#7ee787;--accent2:#58a6ff;--amber:#e3b341;--radius:8px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;background:linear-gradient(rgba(126,231,135,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(126,231,135,.025) 1px,transparent 1px),var(--bg);background-size:32px 32px;color:var(--text);line-height:1.7;font-size:15px}
+    a{color:inherit;text-decoration:none}.container{width:min(1040px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,15,12,.94);border-bottom:1px solid var(--line)}
+    nav{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:700;color:var(--accent)}.brand:before{content:"~/";color:var(--muted)}.brand span{color:var(--text)}
+    .nav-links{display:flex;gap:22px;color:var(--muted);font-size:.88rem}.nav-links a:before{content:"./";color:var(--accent)}.nav-links a:hover{color:var(--accent)}
+    .hero{padding:72px 0 56px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
+    .eyebrow{color:var(--accent);font-size:.86rem;font-weight:700}.eyebrow:before{content:"$ ";color:var(--amber)}
+    h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.08;margin:18px 0;letter-spacing:-.04em}h1 span{color:var(--accent)}
+    .lead{color:var(--muted);max-width:700px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border:1px solid var(--line);background:var(--panel);font-weight:700}.btn.primary{background:var(--accent);color:#07130a;border-color:var(--accent)}.btn:hover{border-color:var(--accent);color:var(--accent)}.btn.primary:hover{color:#07130a;filter:brightness(1.08)}
+    .profile-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:12px 12px 0 rgba(126,231,135,.08)}
+    .profile-card:before{content:"● ● ●  krishna@portfolio: ~";display:block;color:var(--muted);border-bottom:1px solid var(--line);padding:2px 4px 12px;margin-bottom:14px;font-size:.82rem}
+    .profile-card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;filter:saturate(.88) contrast(1.03)}.profile-meta{padding:16px 4px 2px}.profile-meta strong{display:block;color:var(--accent)}.profile-meta strong:before{content:"user: ";color:var(--muted)}.profile-meta span{color:var(--muted);font-size:.88rem}
+    section{padding:58px 0}.section-head{max-width:760px;margin-bottom:28px}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:10px 0;letter-spacing:-.03em}.section-head p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.card:hover{border-color:rgba(126,231,135,.55)}.card i{font-size:1.35rem;color:var(--accent)}.card h3{margin:14px 0 8px;font-size:1.05rem}.card p,.card li{color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:9px}.tag{border:1px solid var(--line);background:var(--panel);padding:7px 10px;color:#c9d8c9;font-size:.86rem}.tag:before{content:"--";color:var(--accent)}
+    .timeline{display:grid;gap:16px}.job{display:grid;grid-template-columns:210px 1fr;gap:26px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}.date{color:var(--amber);font-weight:700}.job h3{margin:0 0 4px;font-size:1.2rem}.company{color:var(--accent2);font-weight:700}.job ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}.job p{color:var(--muted)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:44px 24px;text-align:left}.contact-box:before{content:"krishna@portfolio:~$ ./contact --open";display:block;color:var(--accent);margin-bottom:22px}.contact-box h2{font-size:clamp(2rem,5vw,3rem);margin:0 0 10px}.contact-box p{color:var(--muted)}
+    .socials{display:flex;gap:12px;margin-top:22px}.socials a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);background:var(--bg)}.socials a:hover{color:var(--accent);border-color:var(--accent)}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.86rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    ::selection{background:var(--accent);color:#07130a}
+    @media(max-width:860px){.hero-grid,.two{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:8px}.nav-links{display:none}.hero{padding-top:48px}}
+    @media(max-width:560px){.grid{grid-template-columns:1fr}.container{width:calc(100% - 28px)}section{padding:46px 0}body{font-size:14px}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Krishna Gurung","jobTitle":"Associate Network Engineer","worksFor":{"@type":"Organization","name":"Neology Next Pvt. Ltd."},"address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},"email":"mailto:gurungkris79@gmail.com","url":"https://www.krishnagurung3.com.np/","sameAs":["https://www.linkedin.com/in/krishna-gurung-534702182/","https://github.com/kriGurung"]}
+  </script>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#top">krishna<span>@portfolio</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#expertise">ls expertise/</a><a href="#experience">cat experience.log</a><a href="#education">Education</a><a href="#contact">./contact --open</a>
+      </div>
+    </nav>
+  </div>
+</header>
 
-    <head>
-	
-        <!-- meta data -->
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">whoami && pwd</div>
+        <h1>Krishna Gurung<br><span>Associate Network Engineer</span></h1>
+        <p class="lead">I’m Krishna Gurung, an Associate Network Engineer at Neology Next Pvt. Ltd. with hands-on experience in FortiGate firewalls, FortiSwitch and Cisco switching, wireless access points, Sophos, MDaemon mail servers and Barracuda Email Gateway Defense.</p>
+        <div class="actions">
+          <a class="btn primary" href="#experience"><i class="fa-solid fa-briefcase"></i> View cat experience.log</a>
+          <a class="btn" href="https://www.linkedin.com/in/krishna-gurung-534702182/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+          <a class="btn" href="assets/download/CV.docx" download><i class="fa-solid fa-download"></i> Download CV</a>
+        </div>
+      </div>
+      <div class="profile-card">
+        <img src="assets/images/about/profile-picture.jpg" alt="Krishna Gurung">
+        <div class="profile-meta"><strong>Krishna Gurung</strong><span>Network Security · Switching · Wireless · Email Security</span></div>
+      </div>
+    </div>
+  </section>
 
-        <!--font-family-->
-		<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&amp;subset=devanagari,latin-ext" rel="stylesheet">
-        
-        <!-- title of site -->
-        <title>Krishna Gurung</title>
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">cat about.txt</div>
+        <h2>Practical network engineering, focused on uptime and security.</h2>
+        <p>I work on enterprise network deployment, configuration, troubleshooting and support—from firewall policies, VPNs and SD-WAN to switching, wireless coverage, mail flow and preventive maintenance. My background in cloud engineering helps me connect traditional infrastructure with modern cloud services.</p>
+      </div>
+      <div class="tags" aria-label="Core technologies">
+        <span class="tag">FortiGate</span><span class="tag">FortiSwitch</span><span class="tag">FortiAP</span><span class="tag">Cisco Switching</span><span class="tag">Sophos Firewall</span><span class="tag">IPsec VPN</span><span class="tag">SD-WAN</span><span class="tag">MDaemon</span><span class="tag">Barracuda EGD</span><span class="tag">DNS</span><span class="tag">Active Directory</span><span class="tag">AWS</span><span class="tag">Linux</span>
+      </div>
+    </div>
+  </section>
 
-        <!-- For favicon png -->
-		<link rel="shortcut icon" type="image/icon" href="assets/logo/favicon.png"/>
-       
-        <!--font-awesome.min.css-->
-        <!-- <link rel="stylesheet" href="assets/css/font-awesome.min.css"> -->
+  <section id="expertise">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">ls expertise/</div><h2>What I work with</h2></div>
+      <div class="grid">
+        <article class="card"><i class="fa-solid fa-shield-halved"></i><h3>Firewall &amp; Network Security</h3><p>FortiGate and Sophos configuration, security policies, NAT, web and DNS filtering, application control, user access, logging and firmware upgrades.</p></article>
+        <article class="card"><i class="fa-solid fa-network-wired"></i><h3>Switching &amp; Wireless</h3><p>FortiSwitch, Cisco switches and access points, VLAN design, trunking, stacking, structured network deployment and connectivity troubleshooting.</p></article>
+        <article class="card"><i class="fa-solid fa-lock"></i><h3>VPN &amp; SD-WAN</h3><p>Site-to-site and remote-access VPNs, IPsec troubleshooting, routing, link monitoring and SD-WAN selection based on latency and packet loss.</p></article>
+        <article class="card"><i class="fa-solid fa-envelope-open-text"></i><h3>Email Security &amp; Mail Servers</h3><p>MDaemon administration and troubleshooting, mail queues and sessions, Barracuda Email Gateway Defense, spam protection and mail-flow analysis.</p></article>
+        <article class="card"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Support &amp; Troubleshooting</h3><p>Packet capture and debug analysis, preventive visits, incident reports, configuration backups, vendor coordination and client support.</p></article>
+        <article class="card"><i class="fa-solid fa-cloud"></i><h3>Cloud &amp; Systems</h3><p>BSc IT in Cloud Engineering with AWS apprenticeship experience, plus Linux, Python, SQL, HTML and CSS fundamentals.</p></article>
+      </div>
+    </div>
+  </section>
 
-		<!--flat icon css-->
-		<link rel="stylesheet" href="assets/css/flaticon.css">
+  <section id="experience">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">cat experience.log</div><h2>Professional journey</h2></div>
+      <div class="timeline">
+        <article class="job">
+          <div class="date">Current</div>
+          <div>
+            <h3>Associate Network Engineer</h3>
+            <div class="company">Neology Next Pvt. Ltd. · Kathmandu, Nepal</div>
+            <ul>
+              <li>Deploy, configure and support FortiGate firewalls, FortiSwitch, Cisco switches, wireless access points and Sophos solutions.</li>
+              <li>Implement firewall policies, NAT, IPsec VPN, SD-WAN, DNS and secure remote-access controls.</li>
+              <li>Administer and troubleshoot MDaemon mail servers and Barracuda Email Gateway Defense.</li>
+              <li>Perform firmware upgrades, preventive maintenance, log analysis and structured incident troubleshooting.</li>
+              <li>Prepare technical reports and support enterprise clients across banking, insurance and other sectors.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="date">Nov 2024 – Jan 2025</div>
+          <div>
+            <h3>AWS Solutions Architect Associate Apprenticeship</h3>
+            <div class="company">Adex International · Kathmandu, Nepal</div>
+            <p>Hands-on cloud training and mentorship covering AWS architecture, core cloud services and practical deployment concepts.</p>
+          </div>
+        </article>
+        <article class="job">
+          <div class="date">2019 – 2022</div>
+          <div>
+            <h3>Customer Service &amp; Cashier Roles</h3>
+            <div class="company">Mega Mart Pvt. Ltd. and Mirlung Mithai Bhandar · Kathmandu, Nepal</div>
+            <p>Built strong customer-service, communication, transaction-handling and team-coordination skills.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-		<!--animate.css-->
-        <link rel="stylesheet" href="assets/css/animate.css">
+  <section id="education">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">cat education.txt</div><h2>Learning background</h2></div>
+      <div class="two">
+        <article class="card">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h3>BSc IT in Cloud Engineering</h3>
+          <p><strong>Lord Buddha Education Foundation</strong><br>Maitidevi, Kathmandu</p>
+          <p><strong>Completed September 2026.</strong> Cloud computing, networking, systems and practical IT engineering.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-certificate"></i>
+          <h3>Barracuda Certifications</h3>
+          <ul>
+            <li>EGD01 — Barracuda Email Protection: Email Gateway Defense Foundation</li>
+            <li>ESG01 — Barracuda Email Security Gateway Foundation</li>
+          </ul>
+          <p>Issued August 2026 · Valid through August 2028</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-school"></i>
+          <h3>+2 Science (Biology)</h3>
+          <p><strong>Liverpool International Secondary School</strong><br>New Baneshwar, Kathmandu · 2015–2017</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-book-open"></i>
+          <h3>School Leaving Certificate</h3>
+          <p><strong>Nagarjun Valley Academy</strong><br>Erahiti, Kathmandu · 2015</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-        <!--owl.carousel.css-->
-        <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-		<link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
-		
-        <!--bootstrap.min.css-->
-        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-		
-		<!-- bootsnav -->
-		<link rel="stylesheet" href="assets/css/bootsnav.css" >	
-        
-        <!--style.css-->
-        <link rel="stylesheet" href="assets/css/style.css">
-        
-        <!--responsive.css-->
-        <link rel="stylesheet" href="assets/css/responsive.css">
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div class="eyebrow">./contact --open</div>
+        <h2>Let’s connect.</h2>
+        <p>For network engineering, firewall, switching, wireless or email-security opportunities, reach me by email or LinkedIn.</p>
+        <div class="actions" >
+          <a class="btn primary" href="mailto:gurungkris79@gmail.com"><i class="fa-solid fa-envelope"></i> gurungkris79@gmail.com</a>
+          <a class="btn" href="tel:+9779808159538"><i class="fa-solid fa-phone"></i> +977 9808159538</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/krishna-gurung-534702182/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/kriGurung" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.facebook.com/share/18ncRZwbSB/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://x.com/krishnagur31068" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://www.instagram.com/krishna1061" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-
-        
-        <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-		
-        <!--[if lt IE 9]>
-			<script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
-			<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-        <![endif]-->
-
-    </head>
-	
-	<body>
-		<!--[if lte IE 9]>
-            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
-        <![endif]-->
-		
-		<!-- top-area Start -->
-		<header class="top-area">
-			<div class="header-area">
-				<!-- Start Navigation -->
-			    <nav class="navbar navbar-default bootsnav navbar-fixed dark no-background">
-
-			        <div class="container">
-
-			            <!-- Start Header Navigation -->
-			            <div class="navbar-header">
-			                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
-			                    <i class="fa fa-bars"></i>
-			                </button>
-			                <a class="navbar-brand" href="index.html">KRISHNA GURUNG</a>
-			            </div><!--/.navbar-header-->
-			            <!-- End Header Navigation -->
-
-			            <!-- Collect the nav links, forms, and other content for toggling -->
-			            <div class="collapse navbar-collapse menu-ui-design" id="navbar-menu">
-			                <ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
-			                <li class=" smooth-menu active"></li>
-			                    <li class=" smooth-menu"><a href="#education">education</a></li>
-			                    <li class="smooth-menu"><a href="#skills">skills</a></li>
-			                    <li class="smooth-menu"><a href="#experience">experience</a></li>
-			                    
-			                   
-			                
-			            <li class="smooth-menu"><a href="#contact">contact</a></li>
-			                </ul><!--/.nav -->
-			            </div><!-- /.navbar-collapse -->
-			        </div><!--/.container-->
-			    </nav><!--/nav-->
-			    <!-- End Navigation -->
-			</div><!--/.header-area-->
-
-		    <div class="clearfix"></div>
-
-		</header><!-- /.top-area-->
-		<!-- top-area End -->
-	
-		<!--welcome-hero start -->
-		<section id="welcome-hero" class="welcome-hero">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-12 text-center">
-						<div class="header-text">
-							<h2>hi <span>,</span> i am <br> Krishna GURUNG<br> STUDENT<span>.</span>   </h2>
-							<p>Aspiring Cloud Engineer</p>
-							<a href="assets/download/CV.docx" download>Download Resume</a>
-
-							
-						</div><!--/.header-text-->
-					</div><!--/.col-->
-				</div><!-- /.row-->
-			</div><!-- /.container-->
-
-		</section><!--/.welcome-hero-->
-		<!--welcome-hero end -->
-
-		<!--about start -->
-		<section id="about" class="about">
-			<div class="section-heading text-center">
-				<h2>about me</h2>
-			</div>
-			<div class="container">
-				<div class="about-content">
-					<div class="row">
-						<div class="col-sm-6">
-							<div class="single-about-txt">
-								<h3>
-									I believe myself as a hardworking, innovative, communicative, honest and research oriented
-person. I focus on every little aspect in a work that helps to know the improvement that are
-needed in my work. I have been looking forward this opportunity for some time now, and I'm
-excited to work with team to achieve organizational goals
-								</h3>
-								<p>
-								
-								</p>
-								<div class="row">
-									<div class="col-sm-4">
-										<div class="single-about-add-info">
-											<h3>phone</h3>
-											<p>9808159538</p>
-										</div>
-									</div>
-									<div class="col-sm-4">
-										<div class="single-about-add-info">
-											<h3>email</h3>
-											<p>gurungkris79@gmail.com</p>
-										</div>
-									</div>
-									<div class="col-sm-4">
-
-										<div class="single-about-add-info">
-											<!-- <h3>website</h3> -->
-											<!-- <p> </p>   website add garna milxa  -->
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-sm-offset-1 col-sm-5">
-							<div class="single-about-img">
-								<img src="assets/images/about/profile-picture.jpg" alt="profile_image">
-								<div class="about-list-icon">
-									<ul>
-										<li>
-											<a href="https://www.linkedin.com/in/krishna-gurung-534702182" target="_blank">
-												<i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-											</a>
-											
-										</li><!-- / li -->
-										<li>
-											<a href="https://www.facebook.com/share/18ncRZwbSB/?mibextid=wwXIfr">
-												<i  class="fa-brands fa-facebook" aria-hidden="true"></i>
-											</a>
-											
-										</li><!-- / li -->
-										<li>
-											<a href="https://x.com/krishnagur31068" >
-												<i class=" fa-brands fa-x-twitter" aria-hidden="true"></i>
-											</a>
-											
-										</li><!-- / li -->
-										<li>
-											<a href="https://www.instagram.com/krishna1061?igsh=MWs2dWs3NGZoOHozbQ==&utm_source=ig_contact_invite">
-												<i  class="fa-brands fa-instagram" aria-hidden="true"></i>
-											</a>
-										</li><!-- / li -->
-										<!-- <li>
-											<a href="#">
-												<i  class="fa fa-instagram" aria-hidden="true"></i>
-											</a>
-										</li> -->
-										<!-- / li -->
-										
-										
-									</ul><!-- / ul -->
-								</div><!-- /.about-list-icon -->
-
-							</div>
-
-						</div>
-					</div>
-				</div>
-			</div>
-		</section><!--/.about-->
-		<!--about end -->
-		
-		<!--education start -->
-		<section id="education" class="education">
-			<div class="section-heading text-center">
-				<h2>education</h2>
-			</div>
-			<div class="container">
-				<div class="education-horizontal-timeline">
-					<div class="row">
-						<div class="col-sm-4">
-							<div class="single-horizontal-timeline">
-								<div class="experience-time">
-									<h2>2015</h2>
-									<h3>SLC<span> </span></h3>
-								</div><!--/.experience-time-->
-								<div class="timeline-horizontal-border">
-									<i class="fa fa-circle" aria-hidden="true"></i>
-									<span class="single-timeline-horizontal"></span>
-								</div>
-								<div class="timeline">
-									<div class="timeline-content">
-										<h4 class="title">
-											Nagarjun Valley Academy
-										</h4>
-										<h5>Erahiti, Kathmandu</h5>
-										<p class="description">
-											
-
-											The School Leaving Certificate (SLC) was a high-school matriculation exam in Nepal, introduced in 1934.
-											 It was a crucial milestone, often referred to as the "iron gate," marking the end of secondary education.
-											 The SLC was administered by the Office of the Controller of Examinations under the Ministry of Education.
-											
-									
-										</p>
-									</div><!--/.timeline-content-->
-								</div><!--/.timeline-->
-							</div>
-						</div>
-						<div class="col-sm-4">
-							<div class="single-horizontal-timeline">
-								<div class="experience-time">
-									<h2>2015 - 2017</h2>
-									<h3>+2 <span>Science </span> (Biology)</h3>
-								</div><!--/.experience-time-->
-								<div class="timeline-horizontal-border">
-									<i class="fa fa-circle" aria-hidden="true"></i>
-									<span class="single-timeline-horizontal"></span>
-								</div>
-								<div class="timeline">
-									<div class="timeline-content">
-										<h4 class="title">
-											Liverpool International Secondary School
-										</h4>
-										<h5>New Baneshwar, Kathmandu</h5>
-										<p class="description">
-										
-
-											The +2 Science program in Nepal is a two-year course that provides a 
-											comprehensive understanding of science subjects. It prepares students for careers
-											 in engineering, medicine, research, and other science-related fields. The curriculum 
-											 includes core subjects like Physics, Chemistry, and Mathematics, along with optional subjects. 
-								
-											
-											
-										</p>
-									</div><!--/.timeline-content-->
-								</div><!--/.timeline-->
-							</div>
-						</div>
-						<div class="col-sm-4">
-							<div class="single-horizontal-timeline">
-								<div class="experience-time">
-									<h2>2023 - 2026</h2>
-									<h3>BSc.IT <span>in  </span>(Cloud Engineering) </h3>
-										
-									
-								</div><!--/.experience-time-->
-								<div class="timeline-horizontal-border">
-									<i class="fa fa-circle" aria-hidden="true"></i>
-									<span class="single-timeline-horizontal spacial-horizontal-line
-									"></span>
-								</div>
-								<div class="timeline">
-									<div class="timeline-content">
-										<h4 class="title">
-											Lord Buddha Education Foundation
-										</h4>
-										<h5>Maitidevi, Kathmandu</h5>
-										<p class="description">
-											The BSc IT (Hons) in Cloud Engineering at LBEF is a three-year program focused on cloud computing technologies.
-											 It combines theoretical knowledge with practical applications, 
-											preparing students for careers in cloud computing. The program includes international certifications from Amazon Web Services (AWS)
-										</p>
-									</div><!--/.timeline-content-->
-								</div><!--/.timeline-->
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-
-		</section><!--/.education-->
-		<!--education end -->
-
-		<!--skills start -->
-		<section id="skills" class="skills">
-				<div class="skill-content">
-					<div class="section-heading text-center">
-						<h2>skills</h2>
-					</div>
-					<div class="container">
-						<div class="row">
-							<div class="col-md-6">
-								<div class="single-skill-content">
-									<div class="barWrapper">
-										<span class="progressText">AWS Solution Architect Associate</Html></span>
-										<div class="single-progress-txt">
-											<div class="progress ">
-												<div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
-													  
-												</div>
-											</div>
-											<h3>85%</h3>	
-										</div>
-									</div><!-- /.barWrapper -->
-									<div class="barWrapper">
-										<span class="progressText">Linux</span>
-										<div class="single-progress-txt">
-											<div class="progress ">
-											   <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="10" aria-valuemax="100" style="">
-												    
-											   </div>
-											</div>
-											<h3>80%</h3>	
-										</div>
-									</div><!-- /.barWrapper -->
-									<div class="barWrapper">
-										<span class="progressText">Python</span>
-										<div class="single-progress-txt">
-											<div class="progress ">
-											   <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="10" aria-valuemax="100" style="">
-												   
-											   </div>
-											</div>
-											<h3>75%</h3>	
-										</div>
-									</div><!-- /.barWrapper -->
-									<div class="barWrapper">
-										<span class="progressText">Html</Html></span>
-										<div class="single-progress-txt">
-											<div class="progress ">
-											   <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
-												    
-											   </div>
-											</div>
-											<h3>90%</h3>	
-										</div>
-									</div><!-- /.barWrapper -->
-								</div>
-							</div>
-							<div class="col-md-6">
-								<div class="single-skill-content">
-									<div class="barWrapper">
-										<span class="progressText">CSS</span>
-										<div class="single-progress-txt">
-											<div class="progress ">
-												<div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
-													
-												</div>
-											</div>
-											<h3>88%</h3>	
-										</div>
-									</div><!-- /.barWrapper -->
-									<div class="barWrapper">
-										<span class="progressText">R programming</span>
-										<div class="single-progress-txt">
-											<div class="progress ">
-											   <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="10" aria-valuemax="100" style="">
-												    
-											   </div>
-											</div>
-											<h3>85%</h3>	
-										</div>
-									</div><!-- /.barWrapper -->
-									<div class="barWrapper">
-										<span class="progressText">SQL</span>
-										<div class="single-progress-txt">
-											<div class="progress ">
-											   <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="10" aria-valuemax="100" style="">
-												   
-											   </div>
-											</div>
-											<h3>60%</h3>	
-										</div>
-									</div><!-- /.barWrapper -->
-									<div class="barWrapper">
-										<span class="progressText"> Networking Basic</span>
-										<div class="single-progress-txt">
-											<div class="progress ">
-											   <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="">
-												    
-											   </div>
-											</div>
-											<h3>65%</h3>	
-										</div>
-									</div><!-- /.barWrapper -->
-								</div>
-							</div>
-						</div><!-- /.row -->
-					</div>	<!-- /.container -->		
-				</div><!-- /.skill-content-->
-
-		</section><!--/.skills-->
-		<!--skills end -->
-
-		<!--experience start -->
-		<section id="experience" class="experience">
-			<div class="section-heading text-center">
-				<h2>experience</h2>
-			</div>
-			<div class="container">
-				<div class="experience-content">
-						<div class="main-timeline">
-							<ul>
-								<li>
-									<div class="single-timeline-box fix">
-										<div class="row">
-											<div class="col-md-5">
-												<div class="experience-time text-right">
-													<h2>2019- 2020</h2>
-													<h3>Customer Service Assistant</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-											<div class="col-md-offset-1 col-md-5">
-												<div class="timeline">
-													<div class="timeline-content">
-														<h4 class="title">
-															<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-															Mega Mart Pvt.Ltd
-														</h4>
-														<h5>Sorakhutte, Kathmandu</h5>
-														<p class="description">
-															If customer has inquiries and complaints then assisting
-															 them in polite manner. Carrying the
-                                                            transactions of customer in point of sales system. Coordinating with the team members for
-                                                            smooth operations. 
-														</p>
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
-
-								<li>
-									<div class="single-timeline-box fix">
-										<div class="row">
-											<div class="col-md-offset-1 col-md-5 experience-time-responsive">
-												<div class="experience-time">
-													<h2>
-														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-														
-													</h2>
-													<h3> </h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-											<div class="col-md-5">
-												<div class="timeline">
-													<div class="timeline-content text-right">
-														<h4 class="title">
-															Mirlung Mithai Bhandar
-														</h4>
-														<h5>Bypass, Kathmandu</h5>
-														<p class="description">
-															As a Cashier, I efficiently process transactions, ensuring accuracy and customer satisfaction 
-															while operating cash registers and handling payments. I provide excellent customer service by 
-															answering inquiries and resolving complaints, maintaining a clean checkout area and promoting 
-															store offerings.
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-											<div class="col-md-offset-1 col-md-5 experience-time-main">
-												<div class="experience-time">
-													<h2>
-														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-														2021- 2022
-													</h2>
-													<h3>Cashier</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
-
-								<li>
-									<div class="single-timeline-box fix">
-										<div class="row">
-											<div class="col-md-5">
-												<div class="experience-time text-right">
-													<h2>Nov 2024 - Jan 2025</h2>
-													<h3> AWS solution Associate Apprenticeship</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-											<div class="col-md-offset-1 col-md-5">
-												<div class="timeline">
-													<div class="timeline-content">
-														<h4 class="title">
-															<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-															
-														</h4>
-														Adex International
-														<h5>Kathmandu, Nepal</h5>
-														<p class="description">
-															The Adex international AWS Apprenticeship program provides us hands-on training and mentorship to launch careers in cloud computing. 
-															It includes classroom learning, certifications like AWS Cloud solution Associate, and on-the-job experience with 
-															AWS technologies. This program equips participants with practical skills to succeed in high-demand cloud roles.
-														</p>
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
-
-								<li>
-									
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-										
-
-								<li>
-									
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
-
-							</ul>
-						</div><!--.main-timeline-->
-					</div><!--.experience-content-->
-			</div>
-
-		</section><!--/.experience-->
-		<!--experience end -->
-
-		
-
-		
-		
-
-		<section id="contact" class="contact">
-			<div class="section-heading text-center">
-				<h2>contact me</h2>
-			</div>
-			<div class="container">
-				<div class="contact-content">
-					<div class="row">
-						<div class="col-md-offset-1 col-md-5 col-sm-6">
-							<div class="single-contact-box">
-								<div class="contact-form">
-									<form>
-										<div class="row">
-											<div class="col-sm-6 col-xs-12">
-												<div class="form-group">
-												  <input type="text" class="form-control" id="name" placeholder="Name*" name="name">
-												</div><!--/.form-group-->
-											</div><!--/.col-->
-											<div class="col-sm-6 col-xs-12">
-												<div class="form-group">
-													<input type="email" class="form-control" id="email" placeholder="Email*" name="email">
-												</div><!--/.form-group-->
-											</div><!--/.col-->
-										</div><!--/.row-->
-										<div class="row">
-											<div class="col-sm-12">
-												<div class="form-group">
-													<input type="text" class="form-control" id="subject" placeholder="Subject" name="subject">
-												</div><!--/.form-group-->
-											</div><!--/.col-->
-										</div><!--/.row-->
-										<div class="row">
-											<div class="col-sm-12">
-												<div class="form-group">
-													<textarea class="form-control" rows="8" id="comment" placeholder="Message" ></textarea>
-												</div><!--/.form-group-->
-											</div><!--/.col-->
-										</div><!--/.row-->
-										<div class="row">
-											<div class="col-sm-12">
-												<div class="single-contact-btn">
-													<a class="contact-btn" href="#" role="button">submit</a>
-												</div><!--/.single-single-contact-btn-->
-											</div><!--/.col-->
-										</div><!--/.row-->
-									</form><!--/form-->
-								</div><!--/.contact-form-->
-							</div><!--/.single-contact-box-->
-						</div><!--/.col-->
-						<div class="col-md-offset-1 col-md-5 col-sm-6">
-							<div class="single-contact-box">
-								<div class="contact-adress">
-									<div class="contact-add-head">
-										<h3>Krishna Gurung</h3>
-										<p>Aspiring Cloud Engineer</p>
-									</div>
-									<div class="contact-add-info">
-										<div class="single-contact-add-info">
-											<h3>phone</h3>
-											<p>9808159538</p>
-										</div>
-										<div class="single-contact-add-info">
-											<h3>email</h3>
-											<p>gurungkris79@gmail.com</p>
-										</div>
-										<div class="single-contact-add-info">
-											<h3>website</h3>
-											<p>www.krishnagurung3.com</p>
-										</div>
-									</div>
-								</div><!--/.contact-adress-->
-								<div class="hm-foot-icon">
-									<ul>
-										<ul class="social-icons">
-											<li><a href="https://www.facebook.com/share/18ncRZwbSB/?mibextid=wwXIf" target="_blank"><i class="fa-brands fa-facebook"></i></a></li>
-											<li><a href="https://www.krishnagurung3.com" target="_blank"><i class="fa-brands fa-dribbble"></i></a></li>
-											<li><a href="https://x.com/krishnagur31068" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
-											<li><a href="https://www.linkedin.com/in/krishna-gurung-534702182" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
-											<li><a href="https://www.instagram.com/krishna1061?igsh=MWs2dWs3NGZoOHozbQ==&utm_source=ig_contact_invite" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
-										</ul>
-										
-									</ul><!--/ul-->
-								</div><!--/.hm-foot-icon-->
-							</div><!--/.single-contact-box-->
-						</div><!--/.col-->
-					</div><!--/.row-->
-				</div><!--/.contact-content-->
-			</div><!--/.container-->
-
-		</section><!--/.contact-->
-		<!--contact end -->
-
-		<!--footer-copyright start-->
-		<footer id="footer-copyright" class="footer-copyright">
-			<div class="container">
-				<div class="hm-footer-copyright text-center">
-					<p>
-						&copy; copyright@krishnagurung 
-					</p><!--/p-->
-				</div><!--/.text-center-->
-			</div><!--/.container-->
-
-			<div id="scroll-Top">
-				<div class="return-to-top">
-					<i class="fa fa-angle-up " id="scroll-top" ></i>
-				</div>
-				
-			</div><!--/.scroll-Top-->
-			
-        </footer><!--/.footer-copyright-->
-		<!--footer-copyright end-->
-		
-		<!-- Include all js compiled plugins (below), or include individual files as needed -->
-
-		<script src="assets/js/jquery.js"></script>
-        
-        <!--modernizr.min.js-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
-		
-		<!--bootstrap.min.js-->
-        <script src="assets/js/bootstrap.min.js"></script>
-		
-		<!-- bootsnav js -->
-		<script src="assets/js/bootsnav.js"></script>
-		
-		<!-- jquery.sticky.js -->
-		<script src="assets/js/jquery.sticky.js"></script>
-		
-		<!-- for progress bar start-->
-
-		<!-- progressbar js -->
-		<script src="assets/js/progressbar.js"></script>
-
-		<!-- appear js -->
-		<script src="assets/js/jquery.appear.js"></script>
-
-		<!-- for progress bar end -->
-
-		<!--owl.carousel.js-->
-        <script src="assets/js/owl.carousel.min.js"></script>
-
-
-		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
-		
-        
-        <!--Custom JS-->
-        <script src="assets/js/custom.js"></script>
-        
-    </body>
-	
+<footer>
+  <div class="container footer-row">
+    <span>© <span id="year"></span> Krishna Gurung. All rights reserved.</span>
+    <span>whoami && pwd</span>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
 </html>
